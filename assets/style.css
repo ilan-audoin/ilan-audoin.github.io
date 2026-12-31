@@ -76,6 +76,10 @@ cite{font-style:normal;font-weight:500}
 .signature{font:600 1.3rem Titres,Georgia,serif}
 
 /* Sommaire latéral */
+.programmes{margin-top:2rem;padding:1.1rem 1.3rem;border:1px solid var(--trait);border-radius:6px;max-width:42rem}
+.programmes h2{font-size:1.15rem;margin:0 0 .6rem;padding:0;border:0;color:var(--encre)}
+.programmes ul{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin:0;padding:0;list-style:none}
+.programmes p{margin:.6rem 0 0;font-size:.95rem;color:var(--doux)}
 .avec-sommaire{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:3.5rem;margin-top:2.5rem}
 .sommaire{position:sticky;top:5.25rem;align-self:start;font-size:.97rem}
 .sommaire li{border-left:2px solid var(--trait)}
