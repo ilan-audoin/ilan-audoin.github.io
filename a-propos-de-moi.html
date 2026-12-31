@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos de moi – Physique-chimie Ilan Audoin</title>
+<meta name="description" content="Parcours d’Ilan Audoin, doctorant en physique moléculaire et agrégé de physique-chimie.">
+<meta property="og:title" content="À propos de moi – Physique-chimie Ilan Audoin">
+<meta property="og:description" content="Parcours d’Ilan Audoin, doctorant en physique moléculaire et agrégé de physique-chimie.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/titres.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Passer au contenu principal</a>
+<header class="barre">
+<div class="large">
+<a class="nom" href="index.html">Physique-chimie <span>Ilan Audoin</span></a>
+<nav aria-label="Navigation principale"><ul id="menu"><li><a href="index.html">Objectifs du site</a></li><li><a href="aide-pour-le-lycee.html">Aide pour le lycée</a></li><li><a href="agregation.html">Agrégation</a></li><li><a href="cote-recherche.html">Côté recherche</a></li><li class="autres"><button type="button" aria-expanded="false" aria-controls="sous-menu" class="actif">Autres</button><ul id="sous-menu"><li><a href="publications.html">Publications</a></li><li><a href="divers.html">Divers</a></li><li><a href="quelques-liens-utiles.html">Quelques liens utiles</a></li><li><a href="a-propos-de-moi.html" aria-current="page">À propos de moi</a></li></ul></li></ul></nav>
+<div class="outils">
+<button type="button" id="ouvrir-recherche" aria-label="Rechercher un document"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+<button type="button" id="theme" aria-label="Changer de thème clair ou sombre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="plein" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg></button>
+<button type="button" id="ouvrir-menu" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div>
+</div>
+</header>
+<div class="entete"><div class="large">
+<h1>À propos de moi</h1>
+<figure class="spectre" role="img" aria-label="Raies d’émission visibles du lithium : 460,3, 610,4, 670,8 nanomètres"><div class="plaque"><i style="left:21.30%;--c:rgb(72,141,255)"></i><i style="left:66.79%;--c:rgb(255,159,50)"></i><i style="left:85.09%;--c:rgb(245,63,57)"></i></div><div class="echelle" aria-hidden="true"><b style="left:3.03%">400</b><b style="left:18.18%">450</b><b style="left:33.33%">500</b><b style="left:48.48%">550</b><b style="left:63.64%">600</b><b style="left:78.79%">650</b><b style="left:93.94%">700</b></div><figcaption>Spectre d’émission du lithium, longueurs d’onde en nm</figcaption></figure>
+</div></div>
+<main id="contenu" class="large">
+<div class="prose"><p class="chapeau">Issu de la promotion 2020 du magistère de physique fondamentale de l’Université Paris-Saclay, j’ai été reçu au concours de l’agrégation de physique-chimie, option physique, après une année de préparation à l’ENS Paris-Saclay en 2023. Après avoir été diplômé en juillet 2024 du master QLMN (Quantum, Light, Materials and Nano sciences), parcours "Light &amp; Matter", j’effectue une thèse de physique moléculaire à l’Institut des Sciences Moléculaires d’Orsay. Celle-ci porte sur la spectroscopie de photoélectrons pour aider les observations astrophysiques.</p><p>Pour celles et ceux qui ne le connaissent pas, le magistère de physique est une formation sélective de haut niveau en trois ans destinée aux élèves de classes préparatoires ainsi qu’aux meilleurs étudiants de licence. Elle s’intègre sur dossier et prépare aussi bien aux métiers de la recherche que de l’enseignement. Depuis l’avènement de l’Université Paris-Saclay, cette formation s’est notamment mutualisée avec le cursus de physique de l’École Normale Supérieure Paris-Saclay. En cliquant sur <a href="http://www.magisterepfo.universite-paris-saclay.fr" target="_blank" rel="noopener">ce lien</a>, vous trouverez l’ensemble des informations relatives au magistère.</p><p>Un court <a href="cv.html">CV</a> résumant mon parcours.</p></div>
+</main>
+<footer><div class="large">
+<a href="mailto:ilan.audoin@universite-paris-saclay.fr">ilan.audoin@universite-paris-saclay.fr</a>
+<a href="https://fr.linkedin.com/in/ilan-audoin-6b605a1b9" rel="noopener" target="_blank">LinkedIn</a>
+</div></footer>
+<dialog id="recherche" aria-label="Rechercher un document">
+<form method="dialog"><input type="search" id="requete" placeholder="Rechercher un document" aria-label="Rechercher un document" autocomplete="off"><button>Fermer</button></form>
+<ul id="resultats"></ul>
+</dialog>
+<script src="assets/index-recherche.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

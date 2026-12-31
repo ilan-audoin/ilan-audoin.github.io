@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Côté recherche – Physique-chimie Ilan Audoin</title>
+<meta name="description" content="Travaux et ressources issus des expériences de recherche d’Ilan Audoin.">
+<meta property="og:title" content="Côté recherche – Physique-chimie Ilan Audoin">
+<meta property="og:description" content="Travaux et ressources issus des expériences de recherche d’Ilan Audoin.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/titres.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Passer au contenu principal</a>
+<header class="barre">
+<div class="large">
+<a class="nom" href="index.html">Physique-chimie <span>Ilan Audoin</span></a>
+<nav aria-label="Navigation principale"><ul id="menu"><li><a href="index.html">Objectifs du site</a></li><li><a href="aide-pour-le-lycee.html">Aide pour le lycée</a></li><li><a href="agregation.html">Agrégation</a></li><li><a href="cote-recherche.html" aria-current="page">Côté recherche</a></li><li class="autres"><button type="button" aria-expanded="false" aria-controls="sous-menu">Autres</button><ul id="sous-menu"><li><a href="publications.html">Publications</a></li><li><a href="divers.html">Divers</a></li><li><a href="quelques-liens-utiles.html">Quelques liens utiles</a></li><li><a href="a-propos-de-moi.html">À propos de moi</a></li></ul></li></ul></nav>
+<div class="outils">
+<button type="button" id="ouvrir-recherche" aria-label="Rechercher un document"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+<button type="button" id="theme" aria-label="Changer de thème clair ou sombre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="plein" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg></button>
+<button type="button" id="ouvrir-menu" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div>
+</div>
+</header>
+<div class="entete"><div class="large">
+<h1>Côté recherche</h1>
+<figure class="spectre" role="img" aria-label="Raies d’émission visibles du mercure : 404,7, 435,8, 546,1, 577,0, 579,1 nanomètres"><div class="plaque"><i style="left:4.45%;--c:rgb(124,72,255)"></i><i style="left:13.88%;--c:rgb(85,88,255)"></i><i style="left:47.30%;--c:rgb(161,245,104)"></i><i style="left:56.67%;--c:rgb(247,236,73)"></i><i style="left:57.30%;--c:rgb(252,235,71)"></i></div><div class="echelle" aria-hidden="true"><b style="left:3.03%">400</b><b style="left:18.18%">450</b><b style="left:33.33%">500</b><b style="left:48.48%">550</b><b style="left:63.64%">600</b><b style="left:78.79%">650</b><b style="left:93.94%">700</b></div><figcaption>Spectre d’émission du mercure, longueurs d’onde en nm</figcaption></figure>
+</div></div>
+<main id="contenu" class="large">
+<p class="chapeau prose">Cet onglet est fait pour la soif de sciences qui sommeille en vous. J’y ai rassemblé quelques travaux et ressources concernant mes expériences passées en laboratoire.</p><section><h2>Atomes froids et théorie d’Efimov</h2><p class="prose">Un <a href="documents/recherche/projet-bibliographique-trimeres-efimov.pdf" target="_blank" rel="noopener" title="PDF, 5 pages, 2,9 Mo">projet bibliographique</a> réalisé sur les trimères d’Efimov.</p></section>
+</main>
+<footer><div class="large">
+<a href="mailto:ilan.audoin@universite-paris-saclay.fr">ilan.audoin@universite-paris-saclay.fr</a>
+<a href="https://fr.linkedin.com/in/ilan-audoin-6b605a1b9" rel="noopener" target="_blank">LinkedIn</a>
+</div></footer>
+<dialog id="recherche" aria-label="Rechercher un document">
+<form method="dialog"><input type="search" id="requete" placeholder="Rechercher un document" aria-label="Rechercher un document" autocomplete="off"><button>Fermer</button></form>
+<ul id="resultats"></ul>
+</dialog>
+<script src="assets/index-recherche.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
